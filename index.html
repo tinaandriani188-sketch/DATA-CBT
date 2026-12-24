@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data CBT - Larutan Elektrolit & Non-Elektrolit</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            padding: 24px;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .header h1 {
+            color: #1e3a8a;
+            font-size: 24px;
+        }
+        .header p {
+            color: #64748b;
+            font-size: 14px;
+        }
+        .btn-print {
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+        }
+        .btn-print:hover {
+            opacity: 0.92;
+        }
+        h2 {
+            color: #1e3a8a;
+            font-size: 18px;
+            margin: 28px 0 12px;
+            padding: 8px 14px;
+            background: #eff6ff;
+            border-left: 5px solid #2563eb;
+            border-radius: 4px;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            margin-bottom: 24px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            background: #fff;
+        }
+        th {
+            background-color: #1e40af;
+            color: #ffffff;
+            text-align: left;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            white-space: nowrap;
+        }
+        td {
+            padding: 9px 12px;
+            border: 1px solid #cbd5e1;
+            vertical-align: top;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        .center {
+            text-align: center;
+        }
+        .kunci {
+            font-weight: bold;
+            color: #15803d;
+            text-align: center;
+            background: #dcfce7;
+        }
+        .total-row td {
+            font-weight: bold;
+            background: #e2e8f0;
+        }
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 10px;
+                max-width: 100%;
+            }
+            .btn-print {
+                display: none;
+            }
+            table {
+                font-size: 11px;
+            }
+            th, td {
+                padding: 6px;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div>
+            <h1>Dokumen Data CBT Kimia</h1>
+            <p>Materi: Larutan Elektrolit dan Non-Elektrolit (Bank Soal, Data Siswa &amp; Hasil Ujian)</p>
+        </div>
+        <button class="btn-print" onclick="window.print()">🖨️ Cetak / Simpan PDF</button>
+    </div>
+
+    <!-- 1. BANK SOAL -->
+    <h2>1. Bank Soal (20 Soal Pilihan Ganda A–E)</h2>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th class="center">ID_Soal</th>
+                    <th class="center">No</th>
+                    <th class="center">Jenis</th>
+                    <th>Teks_Soal</th>
+                    <th>Pilihan_A</th>
+                    <th>Pilihan_B</th>
+                    <th>Pilihan_C</th>
+                    <th>Pilihan_D</th>
+                    <th>Pilihan_E</th>
+                    <th class="center">Kunci</th>
+                    <th>Pembahasan</th>
+                    <th class="center">Bobot</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="center">ELK-001</td>
+                    <td class="center">1</td>
+                    <td class="center">PG</td>
+                    <td>Hasil uji daya hantar listrik 5 larutan:<br>• P: lampu padam, tidak ada gelembung<br>• Q: lampu terang, banyak gelembung<br>• R: lampu padam, sedikit gelembung<br>• S: lampu redup, sedikit gelembung<br>• T: lampu terang, banyak gelembung<br>Pasangan elektrolit lemah adalah...</td>
+                    <td>P dan Q</td>
+                    <td>Q dan T</td>
+                    <td>R dan S</td>
+                    <td>P dan R</td>
+                    <td>S dan T</td>
+                    <td class="kunci">C</td>
+                    <td>Elektrolit lemah ditandai dengan lampu redup atau padam tetapi tetap menghasilkan sedikit gelembung gas (R dan S).</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-002</td>
+                    <td class="center">2</td>
+                    <td class="center">PG</td>
+                    <td>Di antara zat berikut, manakah yang dalam keadaan lelehan (cairan murni tanpa air) dapat menghantarkan arus listrik?</td>
+                    <td>HCl</td>
+                    <td>NaCl</td>
+                    <td>CH3COOH</td>
+                    <td>C6H12O6</td>
+                    <td>NH3</td>
+                    <td class="kunci">B</td>
+                    <td>NaCl adalah senyawa ionik yang dalam wujud lelehan memiliki ion-ion yang bergerak bebas sehingga dapat menghantarkan listrik.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-003</td>
+                    <td class="center">3</td>
+                    <td class="center">PG</td>
+                    <td>Sebanyak 0,5 mol asam lemah HX dilarutkan dalam 1 L air. Jika hanya 0,02 mol ion H+ yang terbentuk, maka derajat ionisasi (α) HX adalah...</td>
+                    <td>0,01</td>
+                    <td>0,02</td>
+                    <td>0,04</td>
+                    <td>0,20</td>
+                    <td>0,40</td>
+                    <td class="kunci">C</td>
+                    <td>α = mol terionisasi / mol mula-mula = 0,02 / 0,5 = 0,04.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-004</td>
+                    <td class="center">4</td>
+                    <td class="center">PG</td>
+                    <td>Elektrolit kuat biner (AB) dan terner (A2B) memiliki konsentrasi sama. Perbandingan daya hantar listrik AB : A2B adalah...</td>
+                    <td>1 : 2</td>
+                    <td>2 : 3</td>
+                    <td>3 : 2</td>
+                    <td>1 : 3</td>
+                    <td>2 : 1</td>
+                    <td class="kunci">B</td>
+                    <td>AB terionisasi menjadi 2 ion (A+ + B-), sedangkan A2B menjadi 3 ion (2A+ + B2-). Perbandingannya 2 : 3.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-005</td>
+                    <td class="center">5</td>
+                    <td class="center">PG</td>
+                    <td>Perbedaan sifat daya hantar listrik antara senyawa ionik (KBr) dan kovalen polar (HBr) yang paling tepat adalah...</td>
+                    <td>KBr padat dan HBr cair sama-sama menghantarkan listrik</td>
+                    <td>KBr hanya dalam larutan, HBr dalam lelehan</td>
+                    <td>KBr dalam lelehan dan larutan, HBr hanya dalam larutan air</td>
+                    <td>Keduanya tidak menghantarkan listrik dalam larutan</td>
+                    <td>KBr elektrolit lemah, HBr non-elektrolit</td>
+                    <td class="kunci">C</td>
+                    <td>Senyawa ionik menghantarkan listrik dalam wujud lelehan dan larutan, sedangkan kovalen polar hanya dalam larutan air.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-006</td>
+                    <td class="center">6</td>
+                    <td class="center">PG</td>
+                    <td>Reaksi ionisasi elektrolit kuat dengan jumlah mol ion terbanyak per 1 mol zat terlarut adalah...</td>
+                    <td>NaCl → Na+ + Cl-</td>
+                    <td>CaCl2 → Ca2+ + 2Cl-</td>
+                    <td>Al2(SO4)3 → 2Al3+ + 3SO4^2-</td>
+                    <td>H2SO4 → 2H+ + SO4^2-</td>
+                    <td>Ba(OH)2 → Ba2+ + 2OH-</td>
+                    <td class="kunci">C</td>
+                    <td>Al2(SO4)3 menghasilkan total 5 mol ion (2 mol Al3+ dan 3 mol SO4^2-) per 1 mol zat.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-007</td>
+                    <td class="center">7</td>
+                    <td class="center">PG</td>
+                    <td>Pada uji larutan NH4OH 0,1 M, lampu tidak menyala tetapi muncul sedikit gelembung gas. Penjelasan yang tepat adalah...</td>
+                    <td>NH4OH menguap saat dialiri listrik</td>
+                    <td>NH4OH non-elektrolit yang mengandung gas</td>
+                    <td>Jumlah ion yang dihasilkan sedikit sehingga tidak cukup menyalakan lampu</td>
+                    <td>NH4OH kovalen nonpolar</td>
+                    <td>Elektroda mengalami oksidasi</td>
+                    <td class="kunci">C</td>
+                    <td>NH4OH adalah elektrolit lemah (terionisasi sebagian), sehingga ion yang dihasilkan terlalu sedikit untuk menyalakan lampu.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-008</td>
+                    <td class="center">8</td>
+                    <td class="center">PG</td>
+                    <td>Pasangan senyawa kovalen polar yang tergolong elektrolit lemah saat dilarutkan dalam air adalah...</td>
+                    <td>HCl dan HNO3</td>
+                    <td>NaOH dan KOH</td>
+                    <td>CH3COOH dan HF</td>
+                    <td>C2H5OH dan CO(NH2)2</td>
+                    <td>Na2SO4 dan KCl</td>
+                    <td class="kunci">C</td>
+                    <td>Asam asetat (CH3COOH) dan asam fluorida (HF) merupakan asam lemah (senyawa kovalen polar) yang terionisasi sebagian.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-009</td>
+                    <td class="center">9</td>
+                    <td class="center">PG</td>
+                    <td>Mengapa kristal garam dapur (NaCl) padat tidak dapat menghantarkan arus listrik?</td>
+                    <td>Ion terlalu besar</td>
+                    <td>Ion-ion terikat kuat dalam kisi kristal sehingga tidak bergerak bebas</td>
+                    <td>Muatan ion saling meniadakan</td>
+                    <td>Mengandung ikatan kovalen murni</td>
+                    <td>Memerlukan reaksi redoks</td>
+                    <td class="kunci">B</td>
+                    <td>Dalam fasa padat, ion Na+ dan Cl- terkunci dalam kisi kristal sehingga tidak dapat berpindah membawa muatan.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-010</td>
+                    <td class="center">10</td>
+                    <td class="center">PG</td>
+                    <td>Senyawa: 1) H2SO4, 2) C12H22O11, 3) CH3COOH, 4) Ca(OH)2, 5) C2H5OH. Yang memiliki α = 1 adalah...</td>
+                    <td>1 dan 3</td>
+                    <td>1 dan 4</td>
+                    <td>2 dan 5</td>
+                    <td>3 dan 4</td>
+                    <td>2 dan 3</td>
+                    <td class="kunci">B</td>
+                    <td>H2SO4 (asam kuat) dan Ca(OH)2 (basa kuat) merupakan elektrolit kuat yang terionisasi sempurna (α = 1).</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-011</td>
+                    <td class="center">11</td>
+                    <td class="center">PG</td>
+                    <td>Perbandingan jumlah total partikel dalam 0,1 mol MgCl2 (elektrolit kuat) terhadap 0,1 mol glukosa (C6H12O6) adalah...</td>
+                    <td>1 : 1</td>
+                    <td>2 : 1</td>
+                    <td>3 : 1</td>
+                    <td>1 : 2</td>
+                    <td>1 : 3</td>
+                    <td class="kunci">C</td>
+                    <td>MgCl2 menghasilkan 3 ion (0,3 mol partikel), sedangkan glukosa tetap 1 molekul (0,1 mol partikel). Perbandingan 3 : 1.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-012</td>
+                    <td class="center">12</td>
+                    <td class="center">PG</td>
+                    <td>Jika larutan HCN memiliki derajat ionisasi α = 0,05, persentase molekul HCN yang tidak terionisasi adalah...</td>
+                    <td>5%</td>
+                    <td>15%</td>
+                    <td>50%</td>
+                    <td>95%</td>
+                    <td>99,5%</td>
+                    <td class="kunci">D</td>
+                    <td>Yang terionisasi = 5%, maka yang masih berupa molekul netral = 100% - 5% = 95%.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-013</td>
+                    <td class="center">13</td>
+                    <td class="center">PG</td>
+                    <td>Alasan kimia petugas PLN memutus aliran listrik saat banjir terjadi adalah...</td>
+                    <td>Air murni konduktor terbaik</td>
+                    <td>Air banjir melarutkan garam mineral sehingga menjadi larutan elektrolit</td>
+                    <td>Oksigen terlarut terionisasi</td>
+                    <td>Air banjir bereaksi menghasilkan H2</td>
+                    <td>Air banjir bersifat nonpolar</td>
+                    <td class="kunci">B</td>
+                    <td>Air banjir mengandung berbagai garam/mineral terlarut yang membentuk ion bebas sehingga dapat menghantarkan listrik.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-014</td>
+                    <td class="center">14</td>
+                    <td class="center">PG</td>
+                    <td>Pada konsentrasi sama (0,1 M), larutan yang memberikan nyala lampu paling terang adalah...</td>
+                    <td>CH3COOH</td>
+                    <td>NH4OH</td>
+                    <td>H2CO3</td>
+                    <td>NaCl</td>
+                    <td>AlCl3</td>
+                    <td class="kunci">E</td>
+                    <td>AlCl3 adalah elektrolit kuat yang menghasilkan 4 ion per molekul (Al3+ + 3Cl-), terbanyak di antara opsi lainnya.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-015</td>
+                    <td class="center">15</td>
+                    <td class="center">PG</td>
+                    <td>Zat X padat tidak menghantarkan listrik, lelehannya tidak menghantarkan listrik, tetapi larutannya menghantarkan listrik. Zat X adalah...</td>
+                    <td>NaCl (senyawa ion)</td>
+                    <td>HCl (senyawa kovalen polar)</td>
+                    <td>Cu (logam)</td>
+                    <td>CO(NH2)2 (nonpolar)</td>
+                    <td>MgO (senyawa ion)</td>
+                    <td class="kunci">B</td>
+                    <td>HCl adalah senyawa kovalen polar yang hanya terionisasi ketika dilarutkan dalam pelarut air.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-016</td>
+                    <td class="center">16</td>
+                    <td class="center">PG</td>
+                    <td>Reaksi ionisasi amonia (NH3) dalam air sehingga bersifat elektrolit lemah adalah...</td>
+                    <td>NH3 + H2O ⇌ NH4+ + OH-</td>
+                    <td>NH3 + H2O → NH4+ + OH-</td>
+                    <td>NH3 → N^3- + 3H+</td>
+                    <td>NH3 + H2O → NH2- + H3O+</td>
+                    <td>2NH3 → N2 + 3H2</td>
+                    <td class="kunci">A</td>
+                    <td>Reaksi elektrolit lemah menggunakan panah bolak-balik (⇌) karena hanya terionisasi sebagian.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-017</td>
+                    <td class="center">17</td>
+                    <td class="center">PG</td>
+                    <td>Pasangan senyawa yang keduanya tidak menghasilkan gelembung gas maupun nyala lampu adalah...</td>
+                    <td>Urea dan asam asetat</td>
+                    <td>Etanol dan glukosa</td>
+                    <td>Garam dapur dan sukrosa</td>
+                    <td>Amonia dan metanol</td>
+                    <td>Asam sulfat dan urea</td>
+                    <td class="kunci">B</td>
+                    <td>Etanol (C2H5OH) dan glukosa (C6H12O6) keduanya merupakan larutan non-elektrolit.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-018</td>
+                    <td class="center">18</td>
+                    <td class="center">PG</td>
+                    <td>Air laut memiliki daya hantar listrik lebih besar dibanding air tawar karena...</td>
+                    <td>Suhu lebih tinggi</td>
+                    <td>Konsentrasi ion terlarut (Na+, Cl-) jauh lebih tinggi</td>
+                    <td>Lebih mudah terurai menjadi H2 dan O2</td>
+                    <td>Memiliki pH sangat rendah</td>
+                    <td>Lebih kental</td>
+                    <td class="kunci">B</td>
+                    <td>Kadar garam yang tinggi pada air laut menyediakan jauh lebih banyak ion bebas penghantar listrik.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-019</td>
+                    <td class="center">19</td>
+                    <td class="center">PG</td>
+                    <td>Lampu pada uji H2SO4 0,1 M menyala terang, sedangkan pada CH3COOH 0,1 M redup. Penyebab utamanya adalah...</td>
+                    <td>Mr H2SO4 lebih besar</td>
+                    <td>H2SO4 senyawa ion</td>
+                    <td>H2SO4 terionisasi sempurna sehingga konsentrasi ion totalnya jauh lebih besar</td>
+                    <td>Titik didih CH3COOH lebih tinggi</td>
+                    <td>H2SO4 mengalirkan elektron bebas</td>
+                    <td class="kunci">C</td>
+                    <td>H2SO4 adalah asam kuat (α = 1), sedangkan CH3COOH adalah asam lemah (0 &lt; α &lt; 1).</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr>
+                    <td class="center">ELK-020</td>
+                    <td class="center">20</td>
+                    <td class="center">PG</td>
+                    <td>Pernyataan:<br>(1) Semua senyawa ion larut dalam air menghasilkan elektrolit kuat.<br>(2) Semua senyawa kovalen bersifat non-elektrolit.<br>(3) Elektrolit lemah memiliki 0 &lt; α &lt; 1.<br>(4) Semakin banyak ion, semakin besar daya hantar.<br>Pernyataan benar adalah...</td>
+                    <td>(1), (2), dan (3)</td>
+                    <td>(1), (3), dan (4)</td>
+                    <td>(2) dan (4)</td>
+                    <td>(1) dan (2)</td>
+                    <td>Semua benar</td>
+                    <td class="kunci">B</td>
+                    <td>Pernyataan (2) salah karena ada senyawa kovalen polar seperti HCl yang bersifat elektrolit.</td>
+                    <td class="center">5</td>
+                </tr>
+                <tr class="total-row">
+                    <td colspan="11" style="text-align:right;">Total Bobot Nilai</td>
+                    <td class="center">100</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- 2. DATA SISWA -->
+    <h2>2. Data Siswa (Format Daftar Peserta)</h2>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th class="center" style="width:60px;">No</th>
+                    <th>Nama_Siswa</th>
+                    <th class="center">Kelas</th>
+                    <th class="center">Token_Akses</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="center">1</td>
+                    <td>Contoh: Budi Santoso</td>
+                    <td class="center">X-A</td>
+                    <td class="center">KIM101</td>
+                </tr>
+                <tr>
+                    <td class="center">2</td>
+                    <td>Contoh: Siti Rahmawati</td>
+                    <td class="center">X-A</td>
+                    <td class="center">KIM102</td>
+                </tr>
+                <tr>
+                    <td class="center">3</td>
+                    <td>Contoh: Ahmad Fauzi</td>
+                    <td class="center">X-B</td>
+                    <td class="center">KIM103</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 3. HASIL UJIAN -->
+    <h2>3. Format Rekap Hasil Ujian</h2>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Nama_Siswa</th>
+                    <th class="center">Kelas</th>
+                    <th class="center">Nilai_Akhir</th>
+                    <th class="center">Total_Benar</th>
+                    <th class="center">Total_Salah</th>
+                    <th class="center">Pelanggaran_Tab</th>
+                    <th>Detail_Jawaban</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>24/12/2026 10:15:00</td>
+                    <td>Contoh: Budi Santoso</td>
+                    <td class="center">X-A</td>
+                    <td class="center"><strong>90</strong></td>
+                    <td class="center">18</td>
+                    <td class="center">2</td>
+                    <td class="center">0</td>
+                    <td>1:C, 2:B, 3:C, 4:B, 5:C, ...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
